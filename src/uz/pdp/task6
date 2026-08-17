@@ -1,0 +1,22 @@
+Thread ning 5ta holati
+ New
+            Thread yaratilgan lekin hali start yoki run metodi orqali ishlatilmagan holat
+ Runnable
+            Thread ishga tushirilgan har qznday holat. Agar thread wait yoki blocking holatidan keyin
+            o'zining ishini yana davom ettiradigan bo'lsa threadning holati yana Runnable holatiga qaytib
+            keladi
+ Waiting yoki Blocking
+            Thread boshqa threadlarning ishini bajarib bo'lishini kutish yoki sleep va wait metodlari
+            orqali kutish holatlarida thread Waiting yoki Blocking holatida bo'ladi.
+ Dead yoki Terminated
+            Thread ishini tugatgan yoki majburan to'xtatilgan(interrupt) holat. Bunda Thread qandaydir
+            exception sabab ham ishini tugatib qo'yishi mumkin
+
+join() methodining vazifasi threadni boshqa threadlash ishini tugatmaguncha kutishga majbur qiladi.
+Bazi holatlarda bitta threadning ishi boshqa threadlarga bog'liq bo'ladi join() ni ishlatish shunda kerak
+bo'ladi
+Daemon threadning oddiy threaddan farqi
+    Daemon Thread asosan orqada bajariladigan ishlarni qiladigan thread hisoblanadi. Unga yaqqol misol
+    Garbage Collector hisoblanadi.
+    Daemon Threadga muhim bo'lgan malumotlarni ishonib topshirish xato hisoblanadi. Chunki Daemon Thread
+    ishla va o'chirib tashla tamoyiliga asoslanib ishlaydi

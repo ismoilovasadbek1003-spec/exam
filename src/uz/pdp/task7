@@ -1,0 +1,15 @@
+Serialization va Deserialization
+    Serialization bu java objectlarini bytelarga almashtirib berish
+    Deserialization esa shu bytelarni java objectkariga aylantirish
+
+    Serialization va Deserialization java object malumotlarini fayllarda saqlash va ularni o'qish
+    uchun ishlatiladi
+    Serialization va Deserialization farqlari bular :
+    Serialization:
+        java object ini bytega almashtirib beriladi
+        DataOutputStream bilan ishlaydi
+        Faylni yozish uchun ishlatiladi (Write)
+    Deserialization:
+        bytelarni java objectlariga almashtirib beradi
+        DataInputStream bilan ishlaydi
+        Faylni o'qish uchun ishlatiladi (Write)
